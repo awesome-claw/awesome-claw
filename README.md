@@ -76,6 +76,7 @@ Community-curated and independent. Not an official OpenClaw project unless expli
 - [DigitalOcean OpenClaw Marketplace App](https://docs.digitalocean.com/products/marketplace/catalog/openclaw/) - Marketplace listing for deploying OpenClaw on DigitalOcean.
 - [Zeabur OpenClaw Template](https://zeabur.com/templates/VTZ4FX) - Zeabur template and deployment guide for OpenClaw.
 - [OpenClaw on Cloudflare Workers](https://github.com/cloudflare/moltworker) - Experimental proof of concept for running OpenClaw in Cloudflare Sandbox and Workers infrastructure.
+- [Agent Barn](https://github.com/aai-labs/agent-barn) - Open-source (Apache-2.0) control plane that runs OpenClaw and Hermes on your own Kubernetes cluster with Helm and records every conversation, tool call, log and cost.
 
 ## Examples and Workflows
 
