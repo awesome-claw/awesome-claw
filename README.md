@@ -56,6 +56,7 @@ Community-curated and independent. Not an official OpenClaw project unless expli
 - [Ollama OpenClaw Integration](https://docs.ollama.com/integrations/openclaw) - Ollama documentation for launching OpenClaw with local model support.
 - [AI/ML API OpenClaw Quickstart](https://docs.aimlapi.com/quickstart/openclaw) - Provider quickstart for configuring OpenClaw with AI/ML API models.
 - [OpenClaw Lark/Feishu Plugin](https://github.com/larksuite/openclaw-lark) - Official Lark/Feishu Open Platform plugin for connecting OpenClaw to messages, docs, bases, sheets, calendars, and tasks.
+- [Work Address OpenClaw adapter](https://github.com/work-address/dashboard/tree/main/packages/agent-tracker-openclaw) - Records supported OpenClaw gateway run durations against a client project in Work Address.
 
 ## Coding Agents and ACP
 
